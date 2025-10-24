@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "agentic-4c33c3aa",
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "devCommand": "next dev"
+}

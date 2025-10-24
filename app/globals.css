@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: #0f172a; /* slate-900 */
+  background: #f8fafc; /* slate-50 */
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 24px; }
+.header { margin-bottom: 16px; }
+.header h1 { margin: 0 0 4px; font-size: 28px; }
+.header p { margin: 0; color: #334155; }
+.footer { margin-top: 16px; color: #475569; font-size: 14px; }
+
+.card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.editor {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 16px;
+}
+@media (max-width: 940px) {
+  .editor { grid-template-columns: 1fr; }
+}
+
+.controls { padding: 16px; position: sticky; top: 16px; align-self: start; }
+.controls h2 { margin: 0 0 8px; font-size: 16px; }
+.controls .group { margin: 14px 0; }
+.controls label { display: flex; justify-content: space-between; font-size: 12px; color: #475569; margin-bottom: 6px; }
+.controls input[type="range"] { width: 100%; }
+.controls .row { display: flex; gap: 8px; flex-wrap: wrap; }
+.controls button, .controls .file-input-label {
+  padding: 8px 12px; border-radius: 8px; border: 1px solid #cbd5e1; background: #f1f5f9; color: #0f172a; cursor: pointer;
+}
+.controls button.primary { background: #0ea5e9; border-color: #0284c7; color: white; }
+.controls button.warn { background: #f97316; border-color: #ea580c; color: white; }
+.controls button:disabled { opacity: 0.6; cursor: not-allowed; }
+.controls .toggle { display: inline-flex; align-items: center; gap: 6px; }
+
+.canvas-wrap { padding: 12px; overflow: auto; }
+.canvas-stage { position: relative; display: inline-block; }
+.canvas { max-width: 100%; background: #111827; border-radius: 12px; }
+.overlay { position: absolute; inset: 0; pointer-events: none; }
+
+.dropzone { border: 2px dashed #94a3b8; border-radius: 12px; padding: 20px; text-align: center; color: #475569; background: #f8fafc; }
+.dropzone.drag { background: #e0f2fe; border-color: #0ea5e9; }
+.file-input-label { display: inline-flex; gap: 8px; align-items: center; }
+.file-input { display: none; }
+
+kbd { background: #e2e8f0; border: 1px solid #cbd5e1; border-bottom-width: 2px; padding: 2px 6px; border-radius: 6px; font-size: 12px; }
